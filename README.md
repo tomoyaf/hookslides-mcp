@@ -49,14 +49,14 @@ codex mcp login hookslides
 
 Then ask your agent: *"Read https://hookslides.app/skill.md and make slideshows for my app."*
 
-## What your agent can do (22 tools)
+## What your agent can do (20 tools)
 
 | Group | Tools |
 |---|---|
 | Start | `get_started` (workflow, rules, templates, recipes, filters, AI image prompt kit, your usage) |
 | Your apps and references | `save_app`, `save_reference`, `list_library`, `get_item`, `delete_item` |
 | Plan | `hook_library`, `plan_slideshows` (eight recipes: tips, transform, chat, story, sheet-ja, bubble, timeline, tiers) |
-| Pictures | `upload_image` (your screenshots and photos, or images your agent generates, labelled AI-generated), `search_pexels`, `add_pexels_image` |
+| Pictures | `upload_image` (your screenshots and photos, or images your agent generates, labelled AI-generated) |
 | Slides | `create_slideshow`, `update_slideshow`, `render_slideshow` (1080x1920 for TikTok, 1080x1350 for Instagram), `export_slideshow` (phone page and zip) |
 | Posting | `connect_account`, `list_accounts`, `disconnect_account`, `post_slideshow` (now or scheduled), `post_status`, `post_stats`, `list_music` |
 
