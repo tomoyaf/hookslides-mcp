@@ -4,16 +4,24 @@
 	"title": "HookSlides",
 	"description": "Plan, render and post TikTok and Instagram photo slideshows for your app from your AI agent.",
 	"websiteUrl": "https://hookslides.app/?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_directory",
+	"repository": {
+		"url": "https://github.com/tomoyaf/hookslides-mcp",
+		"source": "github"
+	},
 	"icons": [
 		{
 			"src": "https://hookslides.app/icon-512.png",
 			"mimeType": "image/png",
-			"sizes": ["512x512"]
+			"sizes": [
+				"512x512"
+			]
 		},
 		{
 			"src": "https://hookslides.app/favicon.svg",
 			"mimeType": "image/svg+xml",
-			"sizes": ["any"]
+			"sizes": [
+				"any"
+			]
 		}
 	],
 	"version": "1.0.0",
