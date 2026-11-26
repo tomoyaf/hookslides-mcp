@@ -16,35 +16,36 @@ This repository holds the server's public metadata (`server.json`) and this docu
 
 ## Connect
 
-You need a HookSlides licence key (`hs_…`). Start the 7-day free trial at https://hookslides.app; the key shows right after Stripe Checkout and is emailed to you.
+Add the server URL `https://hookslides.app/mcp` to your client. The first time, a HookSlides sign-in page opens in your browser (OAuth 2.1): enter your subscription's email and use the one-time link or 6-digit code we send, or paste your licence key (`hs_…`). No subscription yet? Start the 7-day trial at https://hookslides.app; the key shows right after Stripe Checkout and is emailed to you.
+
+**Claude** (claude.ai and Claude Desktop): Settings → Connectors → Add custom connector → `https://hookslides.app/mcp` → Connect.
 
 **Claude Code**
 
 ```bash
-claude mcp add --transport http hookslides https://hookslides.app/mcp --header "Authorization: Bearer hs_YOUR_KEY"
+claude mcp add --transport http hookslides https://hookslides.app/mcp
 ```
 
-**Codex** (`~/.codex/config.toml`, with `HOOKSLIDES_KEY` set in your shell)
+Then run `/mcp` in Claude Code and choose hookslides to sign in.
 
-```toml
-[mcp_servers.hookslides]
-url = "https://hookslides.app/mcp"
-bearer_token_env_var = "HOOKSLIDES_KEY"
+**Codex**
+
+```bash
+codex mcp add hookslides --url https://hookslides.app/mcp
+codex mcp login hookslides
 ```
 
 **Cursor** (`.cursor/mcp.json`)
 
 ```json
-{ "mcpServers": { "hookslides": { "url": "https://hookslides.app/mcp", "headers": { "Authorization": "Bearer hs_YOUR_KEY" } } } }
+{ "mcpServers": { "hookslides": { "url": "https://hookslides.app/mcp" } } }
 ```
 
-**Gemini CLI** (`~/.gemini/settings.json`)
+**With a licence key instead of signing in** (Gemini CLI, scripts, or any client): send the header `Authorization: Bearer hs_YOUR_KEY`, or use the URL `https://hookslides.app/mcp/k/hs_YOUR_KEY` in a client that can't send headers.
 
 ```json
 { "mcpServers": { "hookslides": { "httpUrl": "https://hookslides.app/mcp", "headers": { "Authorization": "Bearer hs_YOUR_KEY" } } } }
 ```
-
-**A client that can't send a header**: use the URL `https://hookslides.app/mcp/k/hs_YOUR_KEY`.
 
 Then ask your agent: *"Read https://hookslides.app/skill.md and make slideshows for my app."*
 
