@@ -16,9 +16,11 @@ This repository holds the server's public metadata (`server.json`) and this docu
 
 ## Connect
 
-Add the server URL `https://hookslides.app/mcp` to your client. The first time, a HookSlides sign-in page opens in your browser (OAuth 2.1): enter your subscription's email and use the one-time link or 6-digit code we send, or paste your licence key (`hs_…`). No subscription yet? Start the 7-day trial at https://hookslides.app; the key shows right after Stripe Checkout and is emailed to you.
+Add the server URL `https://hookslides.app/mcp` to your client. The first time, a HookSlides sign-in page opens in your browser (OAuth 2.1): continue with Google or Apple, enter your email and use the one-time link or 6-digit code we send, or paste your API key (`hs_…`). Use your subscription's email. No subscription yet? Start the 7-day trial at https://hookslides.app/signup?utm_source=github, or sign in here and your agent tells you where to start it.
 
 **Claude** (claude.ai and Claude Desktop): Settings → Connectors → Add custom connector → `https://hookslides.app/mcp` → Connect.
+
+**ChatGPT** (on the web): open `chatgpt.com/plugins` → plus button → Add custom MCP server → Server URL `https://hookslides.app/mcp`, OAuth → Create as a plugin → install it and sign in ([OpenAI's guide](https://developers.openai.com/api/docs/guides/custom-mcp-server); your workspace must allow custom servers). Using an OpenAI dot? [Setup, rules and a job to paste](https://hookslides.app/openai-dots-tiktok-slideshows?utm_source=github).
 
 **Claude Code**
 
