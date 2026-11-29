@@ -1,0 +1,12 @@
+{
+  "name": "hookslides",
+  "displayName": "HookSlides",
+  "version": "1.0.0",
+  "description": "Make TikTok and Instagram slideshows for your app, post or schedule them, and read each post's views and saves. Connects the HookSlides MCP server (https://hookslides.app/mcp, OAuth 2.1).",
+  "author": { "name": "HookSlides", "url": "https://hookslides.app/?utm_source=claude_plugin" },
+  "homepage": "https://hookslides.app/?utm_source=claude_plugin",
+  "repository": "https://github.com/tomoyaf/hookslides-mcp",
+  "privacyPolicyUrl": "https://hookslides.app/privacy",
+  "license": "MIT",
+  "keywords": ["tiktok", "instagram", "slideshow", "carousel", "social-media", "app-marketing", "mcp"]
+}

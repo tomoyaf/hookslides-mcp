@@ -28,6 +28,13 @@ claude mcp add --transport http hookslides https://hookslides.app/mcp
 
 Then run `/mcp` in Claude Code and choose hookslides to sign in.
 
+Or as a plugin:
+
+```text
+/plugin marketplace add tomoyaf/hookslides-mcp
+/plugin install hookslides@hookslides
+```
+
 **Codex**
 
 ```bash

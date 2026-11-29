@@ -1,0 +1,13 @@
+{
+  "name": "hookslides",
+  "owner": { "name": "HookSlides", "email": "support@hookslides.app" },
+  "metadata": { "description": "HookSlides for Claude Code: TikTok and Instagram slideshows for your app." },
+  "plugins": [
+    {
+      "name": "hookslides",
+      "description": "Make TikTok and Instagram slideshows for your app, post or schedule them, and read each post's views and saves.",
+      "source": "./",
+      "category": "marketing"
+    }
+  ]
+}
