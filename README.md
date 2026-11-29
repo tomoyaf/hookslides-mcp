@@ -4,7 +4,7 @@
 
 HookSlides is a hosted (remote) MCP server that lets the AI agent you already use (Claude Code, Codex, Cursor, Gemini CLI, Claude, or any client that speaks MCP over HTTP) make TikTok and Instagram photo slideshows that bring users to your app, post them to your own accounts now or on a schedule, and read each post's views back so the next hooks come from what worked.
 
-Your agent writes the words and picks or makes the pictures on your own AI account. HookSlides stores your apps and references, plans slideshows on the formats of slideshows that reached millions of views, draws the slides as JPEGs, posts them, and reads the numbers. HookSlides never receives your AI logins or tokens, and never scrapes TikTok, Instagram or Pinterest.
+Your agent writes the words and picks or makes the pictures on your own AI account. HookSlides stores your apps and references, plans slideshows on the formats of slideshows that reached millions of views, draws the slides as JPEGs, posts them, and reads the numbers. HookSlides never receives your AI logins or tokens. Research tools read public TikTok post numbers through a data provider and return links and numbers only.
 
 - Website: https://hookslides.app (English) · https://hookslides.app/ja/ (日本語)
 - Endpoint: `https://hookslides.app/mcp` (Streamable HTTP)
@@ -49,16 +49,18 @@ codex mcp login hookslides
 
 Then ask your agent: *"Read https://hookslides.app/skill.md and make slideshows for my app."*
 
-## What your agent can do (20 tools)
+## What your agent can do (26 tools)
 
 | Group | Tools |
 |---|---|
 | Start | `get_started` (workflow, rules, templates, recipes, filters, AI image prompt kit, your usage) |
 | Your apps and references | `save_app`, `save_reference`, `list_library`, `get_item`, `delete_item` |
+| Research | `find_viral_slideshows` (the slideshows going viral in your niche, most played first), `account_slideshows`, `study_post` (why one worked: its numbers and top comments) |
 | Plan | `hook_library`, `plan_slideshows` (eight recipes: tips, transform, chat, story, sheet-ja, bubble, timeline, tiers) |
 | Pictures | `upload_image` (your screenshots and photos, or images your agent generates, labelled AI-generated) |
 | Slides | `create_slideshow`, `update_slideshow`, `render_slideshow` (1080x1920 for TikTok, 1080x1350 for Instagram), `export_slideshow` (phone page and zip) |
-| Posting | `connect_account`, `list_accounts`, `disconnect_account`, `post_slideshow` (now or scheduled), `post_status`, `post_stats`, `list_music` |
+| Posting | `connect_account`, `list_accounts`, `disconnect_account`, `post_slideshow` (now or scheduled), `post_status`, `post_stats`, `list_posts`, `list_music` |
+| Notes | `save_note`, `list_notes` (decisions and experiments, so a new chat picks up the work) |
 
 - **Templates** follow what hit slideshows actually look like: TikTok's own text styles (classic outlined text, lowercase tips, white label boxes), real app screenshots or a phone in a hand, an iOS lock screen and iMessage/LINE chats drawn in code, list sheets, TierMaker boards and quiz bubbles. Text stays inside the safe zones. 25 languages, including Japanese, Arabic and Hindi.
 - **Posting**: TikTok photo carousels (direct post or a draft in your TikTok inbox) and Instagram carousels (Business or Creator account). You connect each account once through TikTok's or Instagram's own login screen; you need no developer app and no API keys. TikTok's privacy level, comments and content disclosure are always asked, never preset, and nothing is posted until you agree.
