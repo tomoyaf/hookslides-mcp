@@ -48,6 +48,14 @@ codex mcp login hookslides
 { "mcpServers": { "hookslides": { "url": "https://hookslides.app/mcp" } } }
 ```
 
+**Gemini CLI**
+
+```bash
+gemini extensions install https://github.com/tomoyaf/hookslides-mcp
+```
+
+Then run `/mcp auth hookslides` in Gemini CLI to sign in.
+
 **With a licence key instead of signing in** (Gemini CLI, scripts, or any client): send the header `Authorization: Bearer hs_YOUR_KEY`, or use the URL `https://hookslides.app/mcp/k/hs_YOUR_KEY` in a client that can't send headers.
 
 ```json
