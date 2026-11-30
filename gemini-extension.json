@@ -1,10 +1,10 @@
 {
-  "name": "hookslides",
+  "name": "slidenaut",
   "version": "1.0.0",
   "description": "Make TikTok and Instagram slideshows for your app, post or schedule them, and read each post's views and saves.",
   "mcpServers": {
-    "hookslides": {
-      "httpUrl": "https://hookslides.app/mcp"
+    "slidenaut": {
+      "httpUrl": "https://slidenaut.com/mcp"
     }
   }
 }

@@ -1,23 +1,23 @@
 {
 	"$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-	"name": "app.hookslides/hookslides",
-	"title": "HookSlides",
+	"name": "com.slidenaut/slidenaut",
+	"title": "Slidenaut",
 	"description": "Plan, render and post TikTok and Instagram photo slideshows for your app from your AI agent.",
-	"websiteUrl": "https://hookslides.app/?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_directory",
+	"websiteUrl": "https://slidenaut.com/?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_directory",
 	"repository": {
-		"url": "https://github.com/tomoyaf/hookslides-mcp",
+		"url": "https://github.com/tomoyaf/slidenaut-mcp",
 		"source": "github"
 	},
 	"icons": [
 		{
-			"src": "https://hookslides.app/icon-512.png",
+			"src": "https://slidenaut.com/icon-512.png",
 			"mimeType": "image/png",
 			"sizes": [
 				"512x512"
 			]
 		},
 		{
-			"src": "https://hookslides.app/favicon.svg",
+			"src": "https://slidenaut.com/favicon.svg",
 			"mimeType": "image/svg+xml",
 			"sizes": [
 				"any"
@@ -28,7 +28,7 @@
 	"remotes": [
 		{
 			"type": "streamable-http",
-			"url": "https://hookslides.app/mcp"
+			"url": "https://slidenaut.com/mcp"
 		}
 	]
 }

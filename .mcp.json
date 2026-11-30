@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "hookslides": { "type": "http", "url": "https://hookslides.app/mcp" }
+    "slidenaut": { "type": "http", "url": "https://slidenaut.com/mcp" }
   }
 }

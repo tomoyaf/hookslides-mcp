@@ -1,70 +1,71 @@
-# HookSlides MCP Server
+# Slidenaut MCP Server
 
-<img src="icon.png" alt="HookSlides" width="96" align="right">
+<img src="icon.png" alt="Slidenaut" width="96" align="right">
 
-HookSlides is a hosted (remote) MCP server that lets the AI agent you already use (Claude Code, Codex, Cursor, Gemini CLI, Claude, or any client that speaks MCP over HTTP) make TikTok and Instagram photo slideshows that bring users to your app, post them to your own accounts now or on a schedule, and read each post's views back so the next hooks come from what worked.
+Slidenaut is a hosted (remote) MCP server that lets the AI agent you already use (Claude Code, Codex, Cursor, Gemini CLI, Claude, or any client that speaks MCP over HTTP) make TikTok and Instagram photo slideshows that bring users to your app, post them to your own accounts now or on a schedule, and read each post's views back so the next hooks come from what worked.
 
-Your agent writes the words and picks or makes the pictures on your own AI account. HookSlides stores your apps and references, plans slideshows on the formats of slideshows that reached millions of views, draws the slides as JPEGs, posts them, and reads the numbers. HookSlides never receives your AI logins or tokens. Research tools read public TikTok post numbers through a data provider and return links and numbers only.
+Your agent writes the words and picks or makes the pictures on your own AI account. Slidenaut stores your apps and references, plans slideshows on the formats of slideshows that reached millions of views, draws the slides as JPEGs, posts them, and reads the numbers. Slidenaut never receives your AI logins or tokens. Research tools read public TikTok post numbers through a data provider and return links and numbers only.
 
-- Website: https://hookslides.app (English) · https://hookslides.app/ja/ (日本語)
-- Endpoint: `https://hookslides.app/mcp` (Streamable HTTP)
-- Workflow for agents: https://hookslides.app/skill.md
-- Official MCP Registry: `app.hookslides/hookslides`
+- Website: https://slidenaut.com (English) · https://slidenaut.com/ja/ (日本語)
+- Endpoint: `https://slidenaut.com/mcp` (Streamable HTTP)
+- Workflow for agents: https://slidenaut.com/skill.md
+- Official MCP Registry: `com.slidenaut/slidenaut`
+- Called HookSlides until 2026-11-30: connections to hookslides.app keep working.
 - Made by Fluxenic Inc. (株式会社Fluxenic), Tokyo, Japan
 
-This repository holds the server's public metadata (`server.json`) and this documentation. The server itself is hosted at hookslides.app; there is nothing to install or run.
+This repository holds the server's public metadata (`server.json`) and this documentation. The server itself is hosted at slidenaut.com; there is nothing to install or run.
 
 ## Connect
 
-Add the server URL `https://hookslides.app/mcp` to your client. The first time, a HookSlides sign-in page opens in your browser (OAuth 2.1): continue with Google or Apple, enter your email and use the one-time link or 6-digit code we send, or paste your API key (`hs_…`). Use your subscription's email. No subscription yet? Start the 7-day trial at https://hookslides.app/signup?utm_source=github, or sign in here and your agent tells you where to start it.
+Add the server URL `https://slidenaut.com/mcp` to your client. The first time, a Slidenaut sign-in page opens in your browser (OAuth 2.1): continue with Google or Apple, enter your email and use the one-time link or 6-digit code we send, or paste your API key (`hs_…`). Use your subscription's email. No subscription yet? Start the 7-day trial at https://slidenaut.com/signup?utm_source=github, or sign in here and your agent tells you where to start it.
 
-**Claude** (claude.ai and Claude Desktop): Settings → Connectors → Add custom connector → `https://hookslides.app/mcp` → Connect.
+**Claude** (claude.ai and Claude Desktop): Settings → Connectors → Add custom connector → `https://slidenaut.com/mcp` → Connect.
 
-**ChatGPT** (on the web): open `chatgpt.com/plugins` → plus button → Add custom MCP server → Server URL `https://hookslides.app/mcp`, OAuth → Create as a plugin → install it and sign in ([OpenAI's guide](https://developers.openai.com/api/docs/guides/custom-mcp-server); your workspace must allow custom servers). Using an OpenAI dot? [Setup, rules and a job to paste](https://hookslides.app/openai-dots-tiktok-slideshows?utm_source=github).
+**ChatGPT** (on the web): open `chatgpt.com/plugins` → plus button → Add custom MCP server → Server URL `https://slidenaut.com/mcp`, OAuth → Create as a plugin → install it and sign in ([OpenAI's guide](https://developers.openai.com/api/docs/guides/custom-mcp-server); your workspace must allow custom servers). Using an OpenAI dot? [Setup, rules and a job to paste](https://slidenaut.com/openai-dots-tiktok-slideshows?utm_source=github).
 
 **Claude Code**
 
 ```bash
-claude mcp add --transport http hookslides https://hookslides.app/mcp
+claude mcp add --transport http slidenaut https://slidenaut.com/mcp
 ```
 
-Then run `/mcp` in Claude Code and choose hookslides to sign in.
+Then run `/mcp` in Claude Code and choose slidenaut to sign in.
 
 Or as a plugin:
 
 ```text
-/plugin marketplace add tomoyaf/hookslides-mcp
-/plugin install hookslides@hookslides
+/plugin marketplace add tomoyaf/slidenaut-mcp
+/plugin install slidenaut@slidenaut
 ```
 
 **Codex**
 
 ```bash
-codex mcp add hookslides --url https://hookslides.app/mcp
-codex mcp login hookslides
+codex mcp add slidenaut --url https://slidenaut.com/mcp
+codex mcp login slidenaut
 ```
 
 **Cursor** (`.cursor/mcp.json`)
 
 ```json
-{ "mcpServers": { "hookslides": { "url": "https://hookslides.app/mcp" } } }
+{ "mcpServers": { "slidenaut": { "url": "https://slidenaut.com/mcp" } } }
 ```
 
 **Gemini CLI**
 
 ```bash
-gemini extensions install https://github.com/tomoyaf/hookslides-mcp
+gemini extensions install https://github.com/tomoyaf/slidenaut-mcp
 ```
 
-Then run `/mcp auth hookslides` in Gemini CLI to sign in.
+Then run `/mcp auth slidenaut` in Gemini CLI to sign in.
 
-**With a licence key instead of signing in** (Gemini CLI, scripts, or any client): send the header `Authorization: Bearer hs_YOUR_KEY`, or use the URL `https://hookslides.app/mcp/k/hs_YOUR_KEY` in a client that can't send headers.
+**With a licence key instead of signing in** (Gemini CLI, scripts, or any client): send the header `Authorization: Bearer hs_YOUR_KEY`, or use the URL `https://slidenaut.com/mcp/k/hs_YOUR_KEY` in a client that can't send headers.
 
 ```json
-{ "mcpServers": { "hookslides": { "httpUrl": "https://hookslides.app/mcp", "headers": { "Authorization": "Bearer hs_YOUR_KEY" } } } }
+{ "mcpServers": { "slidenaut": { "httpUrl": "https://slidenaut.com/mcp", "headers": { "Authorization": "Bearer hs_YOUR_KEY" } } } }
 ```
 
-Then ask your agent: *"Read https://hookslides.app/skill.md and make slideshows for my app."*
+Then ask your agent: *"Read https://slidenaut.com/skill.md and make slideshows for my app."*
 
 ## What your agent can do (26 tools)
 
@@ -85,22 +86,22 @@ Then ask your agent: *"Read https://hookslides.app/skill.md and make slideshows 
 
 ## Try asking
 
-- "Read https://hookslides.app/skill.md, look at my repo, and plan 3 TikTok slideshows for my app."
+- "Read https://slidenaut.com/skill.md, look at my repo, and plan 3 TikTok slideshows for my app."
 - "Render the tips slideshow and show me the phone page."
 - "Connect my TikTok account, then schedule the first slideshow for tomorrow at 6 pm."
 - "Which of last month's posts did best, and what should the next hooks be?"
 
 ## Price
 
-7-day free trial with a card (nothing is charged if you cancel before it ends). Then a monthly or yearly subscription at a founding price that stays yours while the subscription runs: the current step and how many seats are left at it are on https://hookslides.app/#pricing. Two connected social accounts are included. Cancel any time at https://hookslides.app/account.
+7-day free trial with a card (nothing is charged if you cancel before it ends). Then a monthly or yearly subscription at a founding price that stays yours while the subscription runs: the current step and how many seats are left at it are on https://slidenaut.com/#pricing. Two connected social accounts are included. Cancel any time at https://slidenaut.com/account.
 
 ## Support and policies
 
-- Support: support@hookslides.app
-- Privacy: https://hookslides.app/privacy
-- Terms: https://hookslides.app/terms
-- Legal notice: https://hookslides.app/legal-notice
+- Support: support@slidenaut.com
+- Privacy: https://slidenaut.com/privacy
+- Terms: https://slidenaut.com/terms
+- Legal notice: https://slidenaut.com/legal-notice
 
 ## License
 
-The documentation and metadata in this repository are MIT licensed. The HookSlides service is operated by Fluxenic Inc. under its terms of service.
+The documentation and metadata in this repository are MIT licensed. The Slidenaut service is operated by Fluxenic Inc. under its terms of service.

@@ -1,10 +1,10 @@
 {
-  "name": "hookslides",
-  "owner": { "name": "HookSlides", "email": "support@hookslides.app" },
-  "metadata": { "description": "HookSlides for Claude Code: TikTok and Instagram slideshows for your app." },
+  "name": "slidenaut",
+  "owner": { "name": "Slidenaut", "email": "support@slidenaut.com" },
+  "metadata": { "description": "Slidenaut for Claude Code: TikTok and Instagram slideshows for your app." },
   "plugins": [
     {
-      "name": "hookslides",
+      "name": "slidenaut",
       "description": "Make TikTok and Instagram slideshows for your app, post or schedule them, and read each post's views and saves.",
       "source": "./",
       "category": "marketing"
