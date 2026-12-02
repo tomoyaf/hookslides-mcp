@@ -9,6 +9,7 @@ Your agent writes the words and picks or makes the pictures on your own AI accou
 - Website: https://slidenaut.com (English) · https://slidenaut.com/ja/ (日本語)
 - Endpoint: `https://slidenaut.com/mcp` (Streamable HTTP)
 - Workflow for agents: https://slidenaut.com/skill.md
+- Free, no sign-up: make a TikTok slideshow or Instagram carousel in the browser at https://slidenaut.com/carousel-maker?utm_source=github
 - Official MCP Registry: `com.slidenaut/slidenaut`
 - Called HookSlides until 2026-11-30: connections to hookslides.app keep working.
 - Made by Fluxenic Inc. (株式会社Fluxenic), Tokyo, Japan
